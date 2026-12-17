@@ -16,7 +16,7 @@ Pakistan Report covers real-world news and developments across Pakistan and beyo
 
 We distinguish established facts from allegations, claims and analysis, and acknowledge uncertainty when information remains incomplete.
 
-Our [Editorial Policy](/editorial-policy/) explains these standards in more detail.
+Our [Editorial Policy](/editorial-policy/) explains these standards in more detail. Our [Corrections Policy](/corrections-policy/) explains how to report an error and how we handle requests.
 
 ## Editorial Responsibility
 
