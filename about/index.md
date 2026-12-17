@@ -20,7 +20,7 @@ Our [Editorial Policy](/editorial-policy/) explains these standards in more deta
 
 ## Editorial Responsibility
 
-Pakistan Report publishes under the editorial byline **Pakistan Report Editorial Desk**, reflecting our commitment to accuracy, responsible journalism and high editorial standards.
+Pakistan Report publishes under the institutional byline [Pakistan Report Editorial Desk](/author/editorial-desk/). The publication is responsible for verifying its reporting, maintaining accuracy and correcting errors.
 
 ## Independence
 

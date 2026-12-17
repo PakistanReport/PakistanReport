@@ -24,6 +24,7 @@
   {% endif %}
 
   <!-- NewsArticle structured data -->
+  {% assign byline_name = page.author | default: site.author.name | strip %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -37,10 +38,11 @@
       "@id": "{{ site.url }}{{ page.url }}"
     },
     "author": {
-  "@type": "Organization",
-  "name": {{ page.author | default: 'Pakistan Report Editorial Desk' | jsonify }},
-  "url": "{{ site.url }}/about/"
-},
+      "@type": "Organization",
+      "name": {{ byline_name | jsonify }}{% if byline_name == site.author.name %},
+      "@id": "{{ site.url }}/author/editorial-desk/#organization",
+      "url": "{{ site.url }}/author/editorial-desk/"{% endif %}
+    },
     "publisher": {
       "@type": "Organization",
       "name": "Pakistan Report",
@@ -607,7 +609,11 @@
 
     By
     <strong>
-      {{ page.author | default: "Pakistan Report Editorial Desk" }}
+      {% if byline_name == site.author.name %}
+        <a href="/author/editorial-desk/" rel="author" style="color:var(--green);text-decoration:underline;text-underline-offset:3px">{{ byline_name | escape }}</a>
+      {% else %}
+        {{ byline_name | escape }}
+      {% endif %}
     </strong>
 
     &nbsp;·&nbsp;
