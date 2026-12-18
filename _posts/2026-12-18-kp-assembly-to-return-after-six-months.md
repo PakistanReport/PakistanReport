@@ -6,7 +6,7 @@ category: "Politics"
 author: "Pakistan Report Editorial Desk"
 date: "2026-12-18 15:32:41 +0500"
 published: true
-image: "/assets/images/2026-12-18-kp-assembly-to-return-after-six-months.png"
+image: "/assets/images/kp-assembly-to-return-after-six-months.webp"
 image_alt: "Pakistan’s national flag flying in front of a white columned building"
 image_caption: "Pakistan Report AI-generated illustration."
 ---
