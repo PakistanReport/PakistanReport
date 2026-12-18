@@ -7,7 +7,7 @@ author: "Pakistan Report Editorial Desk"
 date: "2026-12-18 18:39:12 +0500"
 published: true
 image: "/assets/images/2026-12-18-pakistan-china-expand-maritime-cooperation.webp"
-image_alt: "AI-generated editorial illustration of Pakistani and Chinese flags overlooking a container ship and port infrastructure."
+image_alt: "Pakistani and Chinese flags overlooking a container ship and port infrastructure."
 image_caption: "Pakistan Report AI-generated illustration."
 ---
 
