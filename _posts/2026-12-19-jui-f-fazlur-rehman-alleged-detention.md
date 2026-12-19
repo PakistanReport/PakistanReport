@@ -27,6 +27,8 @@ Attaur Rehman also raised concerns about JUI-F leader Rashid Soomro, claiming th
 
 Murtaza had separately approached the Human Rights Commission of Pakistan over the alleged restrictions on the party chief.
 
+On November 26, authorities stopped Fazlur Rehman from travelling to Sargodha to address a planned gathering. The district administration had barred him and eight other JUI-F leaders from entering the district, citing public order concerns. JUI-F workers staged protests across Pakistan. The following day, Lahore’s police chief denied that police had arrested Fazlur Rehman.
+
 The government did not present a report addressing Fazlur Rehman's alleged detention during Friday's Senate proceedings.
 
 The circumstances and legal basis of the alleged detention have yet to be publicly clarified by the authorities.
