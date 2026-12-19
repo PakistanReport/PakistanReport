@@ -19,7 +19,11 @@ He said the federal government would seek another two-month extension in Februar
 
 ## When will governor’s rule end?
 
-Governor’s rule was imposed in Khyber Pakhtunkhwa on October 11 for an initial period of two months following concerns over the security situation in the province.
+On October 11, President Asif Ali Zardari declared a state of emergency in Khyber Pakhtunkhwa and imposed governor’s rule for an initial two months. The federal government cited worsening security and accused the provincial government of failing to cooperate on counterterrorism.
+
+Talks between the two governments on a joint security strategy had broken down. At the time, Pakistan Tehreek-e-Insaf (PTI) was preparing to march on Islamabad to demand the release of its jailed founder, Imran Khan.
+
+PTI challenged the proclamation in court, questioning why governor’s rule covered the entire province when federal officials had identified 12 districts as the main centres of militant activity.
 
 On December 8, a joint sitting of Parliament approved a two-month extension despite protests from opposition lawmakers.
 
@@ -34,7 +38,5 @@ Chaudhry clarified that governor’s rule and the state of emergency were separa
 He said the emergency would remain in place even after the provincial assembly resumed functioning and would continue until terrorism was eliminated from the province.
 
 The minister said Pakistan had made progress in its fight against terrorism and that security operations against militants would continue.
-
-The federal government had cited growing security concerns and what it described as a lack of cooperation from the PTI-led provincial government when it imposed governor’s rule in October.
 
 Chaudhry did not elaborate on what powers the provincial assembly would exercise after its restoration or how a new provincial government would be formed.
