@@ -24,7 +24,10 @@
   {% endif %}
 
   <!-- NewsArticle structured data -->
-  {% assign byline_name = page.author | default: site.author.name | strip %}
+  {% capture desk_key %}{% include pr-desk-key.html story=page %}{% endcapture %}
+  {% assign desk_key = desk_key | strip %}
+  {% assign desk = site.data.pr_desks[desk_key] %}
+  {% assign byline_name = desk.name | default: page.author | default: site.author.name | strip %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,9 +42,9 @@
     },
     "author": {
       "@type": "Organization",
-      "name": {{ byline_name | jsonify }}{% if byline_name == site.author.name %},
-      "@id": "{{ site.url }}/author/editorial-desk/#organization",
-      "url": "{{ site.url }}/author/editorial-desk/"{% endif %}
+      "name": {{ byline_name | jsonify }}{% if desk %},
+      "@id": "{{ desk.url | absolute_url }}#organization",
+      "url": "{{ desk.url | absolute_url }}"{% endif %}
     },
     "publisher": {
       "@type": "Organization",
@@ -609,8 +612,8 @@
 
     By
     <strong>
-      {% if byline_name == site.author.name %}
-        <a href="/author/editorial-desk/" rel="author" style="color:var(--green);text-decoration:underline;text-underline-offset:3px">{{ byline_name | escape }}</a>
+      {% if desk %}
+        <a href="{{ desk.url | relative_url }}" rel="author" style="color:var(--green);text-decoration:underline;text-underline-offset:3px">{{ byline_name | escape }}</a>
       {% else %}
         {{ byline_name | escape }}
       {% endif %}
@@ -663,16 +666,13 @@
       Advertisement
     </div>
 
+    {% if desk %}
     <div class="article-footer">
-
-      <h2>About this report</h2>
-
-      <p>
-        Pakistan Report aims to provide clear, accurate and useful
-        reporting with context.
-      </p>
-
+      <h2>About the author</h2>
+      <p><strong>{{ desk.name | escape }}</strong><br>{{ desk.summary | escape }}</p>
+      <p><a style="color:var(--green);text-decoration:underline" href="{{ desk.url | relative_url }}">View all articles by the {{ desk.name | remove_first: 'Pakistan Report ' | escape }} →</a></p>
     </div>
+    {% endif %}
 
     {% if page.category %}
       {% assign related_posts = page.pr_more_from %}

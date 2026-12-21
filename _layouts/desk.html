@@ -1,0 +1,79 @@
+---
+layout: default
+---
+{% assign desk = site.data.pr_desks[page.desk_key] %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "{{ page.url | absolute_url }}",
+  "mainEntity": {
+    "@type": "Organization",
+    "@id": "{{ page.url | absolute_url }}#organization",
+    "name": {{ page.title | jsonify }},
+    "url": "{{ page.url | absolute_url }}",
+    "parentOrganization": {"@type":"Organization","name":"Pakistan Report","url":"{{ site.url }}/"}
+  }
+}
+</script>
+<style>
+  .desk { max-width: 820px; }
+  .desk h1 { font-family: Georgia, serif; line-height: 1.2; }
+  .desk h1 { font-size: clamp(30px, 5vw, 44px); padding-bottom: 18px; border-bottom: 2px solid #111815; }
+  .desk p { font: 18px/1.65 Georgia, serif; margin: 18px 0; }
+  .desk p a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+  .desk-list { list-style:none; padding:0; }
+  .desk-list li { padding:14px 0; border-bottom:1px solid #ddd; }
+  .desk-list time { display:block; color:#526259; font-size:14px; margin-bottom:4px; }
+  .desk-list a { font: bold 20px/1.35 Georgia,serif; color:inherit; }
+  .desk-list a:hover { text-decoration:underline; }
+  .desk button { background:var(--green); color:white; border:none; padding:10px 14px; cursor:pointer; }
+  .desk button:disabled { opacity:.5; cursor:default; }
+</style>
+<main class="container desk">
+  <h1>{{ page.title | escape }}</h1>
+  <p>{{ desk.summary | escape }}</p>
+  <p>{{ desk.details | escape }}</p>
+  <p>This is an institutional byline. Pakistan Report takes responsibility for the accuracy of every article published under it. Read our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/corrections-policy/">Corrections Policy</a>.</p>
+  <p><a href="/contact/">Contact the editorial desk</a> or <a href="/about/#our-editorial-desks">browse all desks</a>.</p>
+  <h2 id="desk-archive" tabindex="-1">Latest articles</h2>
+  {% assign article_count = 0 %}
+  <ul class="desk-list">
+    {% for story in site.posts %}
+      {% capture story_key %}{% include pr-desk-key.html story=story %}{% endcapture %}
+      {% assign story_key = story_key | strip %}
+      {% if story_key == page.desk_key %}
+        {% assign article_count = article_count | plus: 1 %}
+        <li><time datetime="{{ story.date | date_to_xmlschema }}">{{ story.date | date: "%B %-d, %Y" }}</time>
+          <a href="{{ story.url | relative_url }}">{{ story.title | escape }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  {% if article_count == 0 %}<p>No articles under this byline yet. <a href="/latest/">Browse the latest stories</a>.</p>{% endif %}
+  {% if article_count > 20 %}
+  <nav aria-label="Article pages" id="desk-pages" hidden>
+    <button type="button">Previous</button>
+    <span aria-live="polite"></span>
+    <button type="button">Next</button>
+  </nav>
+  <script>
+  (() => {
+    const nav = document.getElementById('desk-pages');
+    const rows = document.querySelectorAll('.desk-list li');
+    const [prev, next] = nav.querySelectorAll('button');
+    const pages = Math.ceil(rows.length / 20);
+    function show(n, focus) {
+      rows.forEach((row, i) => { row.hidden = Math.floor(i / 20) !== n; });
+      nav.querySelector('span').textContent = ' Page ' + (n + 1) + ' of ' + pages + ' ';
+      prev.disabled = n === 0;
+      next.disabled = n === pages - 1;
+      prev.onclick = () => show(n - 1, true);
+      next.onclick = () => show(n + 1, true);
+      if (focus) document.getElementById('desk-archive').focus();
+    }
+    show(0, false);
+    nav.hidden = false;
+  })();
+  </script>
+  {% endif %}
+</main>

@@ -1,0 +1,9 @@
+{%- assign pr_credit = include.story.author | default: site.author.name | strip -%}
+{%- if pr_credit == site.author.name or pr_credit == 'Editorial Desk' -%}
+  {%- assign pr_category = include.story.category | default: include.story.categories.first | downcase | strip -%}
+  {%- if site.data.pr_desks[pr_category] -%}
+    {{- pr_category -}}
+  {%- else -%}
+    editorial
+  {%- endif -%}
+{%- endif -%}

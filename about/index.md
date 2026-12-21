@@ -18,9 +18,19 @@ We distinguish established facts from allegations, claims and analysis, and ackn
 
 Our [Editorial Policy](/editorial-policy/) explains these standards in more detail. Our [Corrections Policy](/corrections-policy/) explains how to report an error and how we handle requests.
 
-## Editorial Responsibility
+## Our Editorial Desks
 
-Pakistan Report publishes under the institutional byline [Pakistan Report Editorial Desk](/author/editorial-desk/). The publication is responsible for verifying its reporting, maintaining accuracy and correcting errors.
+Our bylines identify the subject area responsible for each report. Several desks may share the same contributors. Each profile explains what the desk covers, the sources it uses and where to find its latest stories.
+
+- [Pakistan Report National Desk](/author/national-desk/) — Coverage of public services, infrastructure, education, health, weather and security across Pakistan.
+- [Pakistan Report Politics Desk](/author/politics-desk/) — Coverage of Parliament, elections, political parties, constitutional issues and provincial governments.
+- [Pakistan Report Economy Desk](/author/economy-desk/) — Coverage of inflation, interest rates, taxes, public debt and international financing.
+- [Pakistan Report Business Desk](/author/business-desk/) — Coverage of companies, banking, financial markets, energy, trade and investment.
+- [Pakistan Report Technology Desk](/author/technology-desk/) — Coverage of internet access, telecommunications, software exports, startups and emerging technologies.
+- [Pakistan Report World Desk](/author/world-desk/) — Coverage of international affairs, diplomacy, regional security and the global economy.
+- [Pakistan Report Editorial Desk](/author/editorial-desk/) — General announcements, explainers and stories spanning several areas of coverage.
+
+Pakistan Report is responsible for the accuracy of our reporting and for correcting errors. [Contact the editorial desk](/contact/) with questions or feedback.
 
 ## Independence
 

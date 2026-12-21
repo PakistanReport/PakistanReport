@@ -1,0 +1,44 @@
+{
+  "pakistan": {
+    "name": "Pakistan Report National Desk",
+    "url": "/author/national-desk/",
+    "summary": "Coverage of public services, infrastructure, education, health, weather and security across Pakistan.",
+    "details": "The National Desk explains how decisions and events affect communities across the country. Sources include government notices, public records, local authorities and reporting from the affected areas."
+  },
+  "politics": {
+    "name": "Pakistan Report Politics Desk",
+    "url": "/author/politics-desk/",
+    "summary": "Coverage of Parliament, elections, political parties, constitutional issues and provincial governments.",
+    "details": "The Politics Desk draws on parliamentary proceedings, court documents, official statements and independent reporting. We distinguish political claims from established facts and explain the background to public decisions."
+  },
+  "economy": {
+    "name": "Pakistan Report Economy Desk",
+    "url": "/author/economy-desk/",
+    "summary": "Coverage of inflation, interest rates, taxes, public debt and international financing.",
+    "details": "The Economy Desk examines what economic changes mean for households and businesses. Sources include the Pakistan Bureau of Statistics, State Bank of Pakistan, Ministry of Finance, Federal Board of Revenue, IMF and World Bank."
+  },
+  "business": {
+    "name": "Pakistan Report Business Desk",
+    "url": "/author/business-desk/",
+    "summary": "Coverage of companies, banking, financial markets, energy, trade and investment.",
+    "details": "The Business Desk follows developments affecting businesses, investors and consumers. Its sources include Pakistan Stock Exchange filings, company disclosures, regulatory notices and industry surveys."
+  },
+  "technology": {
+    "name": "Pakistan Report Technology Desk",
+    "url": "/author/technology-desk/",
+    "summary": "Coverage of internet access, telecommunications, software exports, startups and emerging technologies.",
+    "details": "The Technology Desk examines how technology affects consumers, freelancers and businesses in Pakistan. It draws on regulatory notices, operator updates, industry data and published research."
+  },
+  "world": {
+    "name": "Pakistan Report World Desk",
+    "url": "/author/world-desk/",
+    "summary": "Coverage of international affairs, diplomacy, regional security and the global economy.",
+    "details": "The World Desk follows developments across South Asia, the Middle East and beyond, with particular attention to their implications for Pakistan. Sources include diplomatic statements, international organisations and established news outlets."
+  },
+  "editorial": {
+    "name": "Pakistan Report Editorial Desk",
+    "url": "/author/editorial-desk/",
+    "summary": "General announcements, explainers and stories spanning several areas of coverage.",
+    "details": "The Editorial Desk brings together reporting that crosses subject areas. It draws on official records, public data, statements and other verifiable sources to explain the background to major developments."
+  }
+}

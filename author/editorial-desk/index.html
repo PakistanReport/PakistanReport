@@ -1,33 +1,6 @@
 ---
-layout: default
+layout: desk
 title: "Pakistan Report Editorial Desk"
-description: "Learn how the Pakistan Report Editorial Desk verifies information, what it covers and how to submit a correction."
+description: "General announcements, explainers and stories spanning several areas of coverage."
+desk_key: editorial
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfilePage",
-  "url": "{{ page.url | absolute_url }}",
-  "mainEntity": {
-    "@type": "Organization",
-    "@id": "{{ page.url | absolute_url }}#organization",
-    "name": {{ page.title | jsonify }},
-    "url": "{{ page.url | absolute_url }}",
-    "parentOrganization": {"@type":"Organization","name":"Pakistan Report","url":"{{ site.url }}/"}
-  }
-}
-</script>
-<style>
-  .desk { max-width: 820px; }
-  .desk h1 { font-family: Georgia, serif; line-height: 1.2; }
-  .desk h1 { font-size: clamp(30px, 5vw, 44px); padding-bottom: 18px; border-bottom: 2px solid #111815; }
-  .desk p { font: 18px/1.65 Georgia, serif; margin: 18px 0; }
-  .desk p a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
-</style>
-<main class="container desk">
-  <h1>{{ page.title | escape }}</h1>
-  <p>Pakistan Report publishes through its Editorial Desk, which covers politics, the economy, business, technology and public affairs in Pakistan, alongside major international developments.</p>
-  <p>Our editorial approach combines original reporting, independent research and in-depth analysis to deliver the latest news, reports and explainers. Our coverage is enhanced by insights drawn from official records, public data, regulatory announcements, company disclosures and other verifiable sources.</p>
-  <p>We are committed to providing readers with accurate, timely and contextual journalism, guided by the principles of fairness and editorial independence, as outlined in our <a href="/editorial-policy/">Editorial Policy</a>.</p>
-  <p>For news tips, feedback or correction requests, please <a href="/contact/">contact us</a> or review our <a href="/corrections-policy/">Corrections Policy</a>.</p>
-</main>
