@@ -26,6 +26,7 @@ description: "Pakistan news, politics, economy, business, technology, world deve
 .pr-home .pr-middle { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); gap:30px; align-items:stretch; margin-bottom:45px; }
 .pr-home .pr-middle section[aria-label="In Focus"] { display:flex; flex-direction:column; }
 .pr-home .pr-middle > section { min-width:0; }
+.pr-home .pr-middle > section:only-of-type { grid-column:1/-1; }
 .pr-home .pr-middle .section-heading { min-height:43px; margin:0 0 10px; display:flex; align-items:center; justify-content:space-between; border-bottom:2px solid var(--pr-green); }
 .pr-home .pr-middle .section-heading h2 { margin:0; color:var(--pr-green); font:700 25px/1.2 Georgia,serif; }
 .pr-home .pr-latest-item { display:grid; grid-template-columns:112px minmax(0,1fr); gap:13px; border-bottom:1px solid var(--pr-line); padding:10px 0; }
@@ -249,24 +250,20 @@ description: "Pakistan news, politics, economy, business, technology, world deve
 {% assign lead = regular_posts.first %}
 {% if lead %}{% assign used_urls = used_urls | append: lead.url | append: "|" %}{% endif %}
 
-{% comment %}Choose a rotating In Focus story from recent regular posts at build time, excluding the main story.{% endcomment %}
+{% comment %}Choose a rotating In Focus story from today's regular posts (Asia/Karachi), excluding the main story. Never fall back to an older date.{% endcomment %}
 {% assign focus = nil %}
-{% assign focus_cutoff = site.time | date: "%s" | minus: 172800 %}
+{% assign focus_today = site.time | date: "%Y-%m-%d" %}
 {% assign focus_candidates = "" | split: "," %}
 {% for post in regular_posts %}
   {% if post.url == lead.url %}{% continue %}{% endif %}
   {% if post.title == "PSO, SSGC LPG Face Possible Rs1 Billion Loss on Imported Shipment" %}{% continue %}{% endif %}
-  {% assign post_seconds = post.date | date: "%s" | plus: 0 %}
-  {% if post_seconds >= focus_cutoff %}
+  {% assign focus_post_day = post.date | date: "%Y-%m-%d" %}
+  {% if focus_post_day == focus_today %}
     {% assign focus_candidates = focus_candidates | push: post %}
   {% endif %}
 {% endfor %}
 {% if focus_candidates.size > 0 %}
   {% assign focus = focus_candidates | sample %}
-{% else %}
-  {% for post in regular_posts %}
-    {% if post.url != lead.url %}{% assign focus = post %}{% break %}{% endif %}
-  {% endfor %}
 {% endif %}
 {% if focus %}{% assign focus_token = focus.url | prepend: "|" | append: "|" %}{% assign used_urls = used_urls | append: focus.url | append: "|" %}{% endif %}
 
@@ -354,7 +351,7 @@ description: "Pakistan news, politics, economy, business, technology, world deve
   {% endfor %}
 {% endfor %}
 {% if lead %}
-  <!-- Main story is the newest regular article; Editor's Picks may be curated; In Focus rotates among recent stories at build time. -->
+  <!-- Main story is the newest regular article; Editor's Picks may be curated; In Focus rotates among today's stories at build time. -->
   <section class="pr-lead-grid" aria-label="Featured reporting">
     <article class="pr-lead">
       {% if lead.image %}<a href="{{ lead.url | relative_url }}"><img class="pr-lead-image" src="{{ lead.image | relative_url }}" alt="{{ lead.image_alt | default: lead.title | escape }}"></a>{% endif %}
@@ -403,13 +400,37 @@ description: "Pakistan news, politics, economy, business, technology, world deve
       {% endfor %}
     </section>
     {% if focus %}
-    <section aria-label="In Focus">
+    <section aria-label="In Focus" data-focus-day="{{ focus_today }}">
       <div class="section-heading"><h2>In Focus</h2></div>
       <article class="pr-focus-card">
         {% if focus.image %}<a class="pr-focus-image-link" href="{{ focus.url | relative_url }}"><img class="pr-focus-image" src="{{ focus.image | relative_url }}" alt="{{ focus.image_alt | default: focus.title | escape }}" loading="lazy"></a>{% endif %}
         <div class="pr-focus-copy"><h3><a href="{{ focus.url | relative_url }}">{{ focus.title }}</a></h3>{% if focus.description %}<p>{{ focus.description }}</p>{% endif %}<div class="date">Feature &nbsp; | &nbsp; {{ focus.date | date: "%B %-d, %Y" }}</div></div>
       </article>
     </section>
+    <script>
+      (function () {
+        var section = document.currentScript.previousElementSibling;
+        var dayFormatter = new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Karachi', year: 'numeric', month: '2-digit', day: '2-digit'
+        });
+        function expireFocus() {
+          var day = {};
+          dayFormatter.formatToParts(new Date()).forEach(function (part) {
+            day[part.type] = part.value;
+          });
+          if (section.dataset.focusDay !== day.year + '-' + day.month + '-' + day.day) {
+            section.remove();
+          }
+        }
+        expireFocus();
+        if (section.isConnected) {
+          var timer = setInterval(function () {
+            expireFocus();
+            if (!section.isConnected) clearInterval(timer);
+          }, 15000);
+        }
+      }());
+    </script>
     {% endif %}
   </div>
 
