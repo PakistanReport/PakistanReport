@@ -6,7 +6,7 @@ category: "Business"
 author: "Pakistan Report Editorial Desk"
 date: "2026-12-27 17:23:42 +0500"
 published: true
-image: "/assets/images/2026-12-27-pakistan-car-imports-surge-auto-parts-import-bill.png"
+image: "/assets/images/2026-12-27-pakistan-car-imports-surge-auto-parts-import-bill.webp"
 image_alt: "Imported vehicles lined up beside a cargo ship at Karachi Port."
 image_caption: "Pakistan Report Illustration"
 ---
