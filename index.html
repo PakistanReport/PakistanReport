@@ -214,7 +214,7 @@ description: "Pakistan news, politics, economy, business, technology, world deve
  body:has(.pr-home) > .nav,
  body:has(.pr-home) > footer { display:none; }
  .pr-desktop-header { display:block; background:#fff; }
- .pr-desktop-header .pr-topline { display:none; height:26px; background:#064c3b; color:#fff; font:15px Georgia,serif; text-align:right; padding:3px max(3%,calc((100% - 1180px)/2)); }
+ .pr-desktop-header .pr-topline { height:26px; background:#064c3b; color:#fff; font:15px Georgia,serif; text-align:right; padding:3px max(3%,calc((100% - 1180px)/2)); }
  .pr-desktop-header .pr-brand { padding:8px 0 7px; width:94%; max-width:1180px; margin:auto; }
  .pr-desktop-header .pr-brand a { display:block; color:#064c3b; font:700 36px/1.08 Georgia,serif; letter-spacing:-1px; }
  .pr-desktop-header .pr-brand p { margin:0; font:16px Georgia,serif; color:#383838; }
@@ -236,7 +236,7 @@ description: "Pakistan news, politics, economy, business, technology, world deve
 </style>
 
 <div class="pr-desktop-header" aria-label="Pakistan Report desktop header">
-  <div class="pr-topline">Pakistan, the Region and the World</div>
+  <div class="pr-topline"><span style="visibility: hidden;">Pakistan, the Region and the World</span></div>
   <div class="pr-brand"><a href="{{ '/' | relative_url }}">PAKISTAN REPORT</a><p>The News in Perspective</p></div>
   <nav class="pr-desktop-nav" aria-label="Main navigation"><div class="pr-desktop-nav-inner">
     <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/pakistan/' | relative_url }}">Pakistan</a><a href="{{ '/politics/' | relative_url }}">Politics</a><a href="{{ '/economy/' | relative_url }}">Economy</a><a href="{{ '/business/' | relative_url }}">Business</a><a href="{{ '/technology/' | relative_url }}">Technology</a><a href="{{ '/world/' | relative_url }}">World</a>
