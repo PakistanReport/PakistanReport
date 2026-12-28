@@ -27,7 +27,11 @@
   {% capture desk_key %}{% include pr-desk-key.html story=page %}{% endcapture %}
   {% assign desk_key = desk_key | strip %}
   {% assign desk = site.data.pr_desks[desk_key] %}
-  {% assign byline_name = desk.name | default: page.author | default: site.author.name | strip %}
+  {% assign person = nil %}
+  {% if page.author == site.data.pr_kamran.name %}
+    {% assign person = site.data.pr_kamran %}
+  {% endif %}
+  {% assign byline_name = person.name | default: desk.name | default: page.author | default: site.author.name | strip %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,8 +45,10 @@
       "@id": "{{ site.url }}{{ page.url }}"
     },
     "author": {
-      "@type": "Organization",
-      "name": {{ byline_name | jsonify }}{% if desk %},
+      "@type": "{% if person %}Person{% else %}Organization{% endif %}",
+      "name": {{ byline_name | jsonify }}{% if person %},
+      "@id": {{ person.url | absolute_url | append: "#person" | jsonify }},
+      "url": {{ person.url | absolute_url | jsonify }}{% elsif desk %},
       "@id": "{{ desk.url | absolute_url }}#organization",
       "url": "{{ desk.url | absolute_url }}"{% endif %}
     },
@@ -612,7 +618,9 @@
 
     By
     <strong>
-      {% if desk %}
+      {% if person %}
+        <a href="{{ person.url | relative_url }}" rel="author" style="color:var(--green);text-decoration:underline;text-underline-offset:3px">{{ byline_name | escape }}</a>
+      {% elsif desk %}
         <a href="{{ desk.url | relative_url }}" rel="author" style="color:var(--green);text-decoration:underline;text-underline-offset:3px">{{ byline_name | escape }}</a>
       {% else %}
         {{ byline_name | escape }}
@@ -664,7 +672,14 @@
       Advertisement
     </div>
 
-    {% if desk %}
+    {% if person %}
+    <div class="article-footer">
+      <h2>About the author</h2>
+      <p><strong>{{ person.name | escape }}</strong><br>{{ person.designation | escape }}</p>
+      <p>{{ person.bio | escape }}</p>
+      <p><a style="color:var(--green);text-decoration:underline" href="{{ person.url | relative_url }}">View author profile and articles →</a></p>
+    </div>
+    {% elsif desk %}
     <div class="article-footer">
       <h2>About the author</h2>
       <p><strong>{{ desk.name | escape }}</strong><br>{{ desk.summary | escape }}</p>
