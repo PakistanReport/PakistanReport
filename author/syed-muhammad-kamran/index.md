@@ -1,10 +1,12 @@
 ---
 layout: page
 title: "Syed Muhammad Kamran"
-description: "Economics, Business & Technology Desk"
+description: "Editor-in-Chief of Pakistan Report; Economics, Business & Technology Desk"
 ---
 
-Syed Muhammad Kamran is a Karachi-based financial markets professional with 15 years of industry experience. He currently serves as Head of Department at a leading Pakistani investment firm. His expertise spans economic and business research, capital market analysis, equity and commodity markets, and investment trends. He contributes to the Economics, Business & Technology Desk at Pakistan Report, offering analytical perspectives on developments shaping Pakistan and the global economy.
+**{{ site.data.pr_kamran.designation }}**
+
+{{ site.data.pr_kamran.bio }}
 
 ## Editorial desks
 
@@ -59,7 +61,9 @@ Syed Muhammad Kamran is a Karachi-based financial markets professional with 15 y
     "@id": {{ page.url | absolute_url | append: "#person" | jsonify }},
     "name": {{ page.title | jsonify }},
     "url": {{ page.url | absolute_url | jsonify }},
-    "description": "Syed Muhammad Kamran is a Karachi-based financial markets professional with 15 years of industry experience. He currently serves as Head of Department at a leading Pakistani investment firm. His expertise spans economic and business research, capital market analysis, equity and commodity markets, and investment trends. He contributes to the Economics, Business & Technology Desk at Pakistan Report, offering analytical perspectives on developments shaping Pakistan and the global economy."
+    "jobTitle": {{ site.data.pr_kamran.editorial_role | jsonify }},
+    "worksFor": {"@type":"Organization","name":"Pakistan Report","url":{{ site.url | append: "/" | jsonify }}},
+    "description": {{ site.data.pr_kamran.bio | jsonify }}
   }
 }
 </script>

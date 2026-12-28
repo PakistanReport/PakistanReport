@@ -18,11 +18,14 @@ We distinguish established facts from allegations, claims and analysis, and ackn
 
 Our [Editorial Policy](/editorial-policy/) explains these standards in more detail. Our [Corrections Policy](/corrections-policy/) explains how to report an error and how we handle requests.
 
+## Editorial Leadership
+
+[Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — **Editor-in-Chief**. He is a Karachi-based financial markets professional with 15 years of industry experience, specialising in economic and business research, capital market analysis and investment trends. He also contributes to Economy, Business and Technology coverage.
+
 ## Editorial Contributors
 
 Pakistan Report publishes articles under named author bylines as well as institutional desk bylines. Named author bylines link to individual profiles, where readers can learn about the author's professional background, expertise and published work. Institutional desk bylines identify reporting credited to the publication's editorial team rather than an individual.
 
-- [Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — Economics, Business & Technology Desk. A Karachi-based financial markets professional with 15 years of industry experience, specialising in economic and business research, capital market analysis and investment trends.
 
 ## Our Editorial Desks
 
