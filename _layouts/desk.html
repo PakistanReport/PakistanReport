@@ -34,7 +34,7 @@ layout: default
   <h1>{{ page.title | escape }}</h1>
   <p>{{ desk.summary | escape }}</p>
   <p>{{ desk.details | escape }}</p>
-  <p>This is an institutional byline. Pakistan Report takes responsibility for the accuracy of every article published under it. Read our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/corrections-policy/">Corrections Policy</a>.</p>
+  <p>{% if page.desk_key == "economy" or page.desk_key == "business" or page.desk_key == "technology" %}This is an editorial desk.{% else %}This is an institutional byline.{% endif %} Pakistan Report takes responsibility for the accuracy of every article published under it. Read our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/corrections-policy/">Corrections Policy</a>.</p>
   <p><a href="/contact/">Contact the editorial desk</a> or <a href="/about/#our-editorial-desks">browse all desks</a>.</p>
   {% if page.desk_key == "economy" or page.desk_key == "business" or page.desk_key == "technology" %}
   <h2>Editorial Contributors</h2>
