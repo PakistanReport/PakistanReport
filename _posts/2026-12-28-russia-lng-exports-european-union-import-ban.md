@@ -1,6 +1,6 @@
 ---
 layout: "article"
-title: "Russia to redirect LNG exports as European Union import ban takes effect"
+title: "Russia to Redirect LNG Exports as European Union Import Ban Takes Effect"
 description: "Russia plans to redirect liquefied natural gas supplies to alternative markets from January 1, potentially reshaping global LNG trade as Pakistan seeks additional energy supplies."
 category: "World"
 author: "Pakistan Report Editorial Desk"
