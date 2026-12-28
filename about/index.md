@@ -22,11 +22,6 @@ Our [Editorial Policy](/editorial-policy/) explains these standards in more deta
 
 [Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — **Editor-in-Chief**. He is a Karachi-based financial markets professional with 15 years of industry experience, specialising in economic and business research, capital market analysis and investment trends. He also contributes to Economy, Business and Technology coverage.
 
-## Editorial Contributors
-
-Pakistan Report publishes articles under named author bylines as well as institutional desk bylines. Named author bylines link to individual profiles, where readers can learn about the author's professional background, expertise and published work. Institutional desk bylines identify reporting credited to the publication's editorial team rather than an individual.
-
-
 ## Our Editorial Desks
 
 Our editorial desks organise coverage by subject area. Individual authors may contribute across several desks. Each desk profile explains its editorial focus, sources and latest stories.
