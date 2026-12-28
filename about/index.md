@@ -32,6 +32,10 @@ Our bylines identify the subject area responsible for each report. Several desks
 
 Pakistan Report is responsible for the accuracy of our reporting and for correcting errors. [Contact the editorial desk](/contact/) with questions or feedback.
 
+## Editorial Contributors
+
+- [Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — Economics, Business & Technology Desk.
+
 ## Independence
 
 Pakistan Report maintains an independent editorial approach, guided by accuracy, public interest and the relevance of the issues we cover.
