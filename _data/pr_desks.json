@@ -14,7 +14,7 @@
   "economy": {
     "name": "Pakistan Report Economy Desk",
     "url": "/author/economy-desk/",
-    "summary": "Coverage of inflation, interest rates, taxes, public debt and international financing.",
+    "summary": "Coverage of Pakistan's economy, inflation, interest rates, taxes and public debt.",
     "details": "The Economy Desk examines what economic changes mean for households and businesses. Sources include the Pakistan Bureau of Statistics, State Bank of Pakistan, Ministry of Finance, Federal Board of Revenue, IMF and World Bank."
   },
   "business": {
@@ -26,7 +26,7 @@
   "technology": {
     "name": "Pakistan Report Technology Desk",
     "url": "/author/technology-desk/",
-    "summary": "Coverage of internet access, telecommunications, software exports, startups and emerging technologies.",
+    "summary": "Coverage of emerging technologies, the web, telecommunications, software exports and startups.",
     "details": "The Technology Desk examines how technology affects consumers, freelancers and businesses in Pakistan. It draws on regulatory notices, operator updates, industry data and published research."
   },
   "world": {

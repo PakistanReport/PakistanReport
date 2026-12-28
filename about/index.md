@@ -33,9 +33,9 @@ Our editorial desks organise coverage by subject area. Individual authors may co
 
 - [Pakistan Report National Desk](/author/national-desk/) — Coverage of public services, infrastructure, education, health, weather and security across Pakistan.
 - [Pakistan Report Politics Desk](/author/politics-desk/) — Coverage of Parliament, elections, political parties, constitutional issues and provincial governments.
-- [Pakistan Report Economy Desk](/author/economy-desk/) — Coverage of inflation, interest rates, taxes, public debt and international financing.
+- [Pakistan Report Economy Desk](/author/economy-desk/) — Coverage of Pakistan's economy, inflation, interest rates, taxes and public debt.
 - [Pakistan Report Business Desk](/author/business-desk/) — Coverage of companies, banking, financial markets, energy, trade and investment.
-- [Pakistan Report Technology Desk](/author/technology-desk/) — Coverage of internet access, telecommunications, software exports, startups and emerging technologies.
+- [Pakistan Report Technology Desk](/author/technology-desk/) — Coverage of emerging technologies, the web, telecommunications, software exports and startups.
 - [Pakistan Report World Desk](/author/world-desk/) — Coverage of international affairs, diplomacy, regional security and the global economy.
 - [Pakistan Report Editorial Desk](/author/editorial-desk/) — General announcements, explainers and stories spanning several areas of coverage.
 
