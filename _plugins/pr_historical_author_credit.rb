@@ -8,7 +8,7 @@ module Jekyll
     safe true
     priority :highest
 
-    NEW_AUTHOR_START = Time.iso8601("2026-12-28T14:44:00Z")
+    NEW_AUTHOR_START = Time.iso8601("2026-12-28T00:00:00+05:00")
     KAMRAN_BEATS = %w[economy business technology].freeze
 
     def generate(site)
