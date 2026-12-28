@@ -18,9 +18,15 @@ We distinguish established facts from allegations, claims and analysis, and ackn
 
 Our [Editorial Policy](/editorial-policy/) explains these standards in more detail. Our [Corrections Policy](/corrections-policy/) explains how to report an error and how we handle requests.
 
+## Editorial Contributors
+
+Pakistan Report publishes articles under named author bylines as well as institutional desk bylines. Named author bylines link to individual profiles, where readers can learn about the author's professional background, expertise and published work. Institutional desk bylines identify reporting credited to the publication's editorial team rather than an individual.
+
+- [Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — Economics, Business & Technology Desk. A Karachi-based financial markets professional with 15 years of industry experience, specialising in economic and business research, capital market analysis and investment trends.
+
 ## Our Editorial Desks
 
-Our bylines identify the subject area responsible for each report. Several desks may share the same contributors. Each profile explains what the desk covers, the sources it uses and where to find its latest stories.
+Our editorial desks organise coverage by subject area. Individual authors may contribute across several desks. Each desk profile explains its editorial focus, sources and latest stories.
 
 - [Pakistan Report National Desk](/author/national-desk/) — Coverage of public services, infrastructure, education, health, weather and security across Pakistan.
 - [Pakistan Report Politics Desk](/author/politics-desk/) — Coverage of Parliament, elections, political parties, constitutional issues and provincial governments.
@@ -31,10 +37,6 @@ Our bylines identify the subject area responsible for each report. Several desks
 - [Pakistan Report Editorial Desk](/author/editorial-desk/) — General announcements, explainers and stories spanning several areas of coverage.
 
 Pakistan Report is responsible for the accuracy of our reporting and for correcting errors. [Contact the editorial desk](/contact/) with questions or feedback.
-
-## Editorial Contributors
-
-- [Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — Economics, Business & Technology Desk.
 
 ## Independence
 
