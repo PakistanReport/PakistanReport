@@ -31,7 +31,7 @@ Asian spot LNG prices averaged $21.50 per million British thermal units between 
 
 ## Implications for Pakistan
 
-Pakistan is seeking additional LNG supplies to meet winter demand. Pakistan LNG Limited recently invited international bids for a cargo scheduled for delivery between December 30 and January 1.
+Pakistan LNG Limited separately invited bids from international suppliers to purchase one LNG cargo for the country's domestic gas requirements. The cargo was sought for delivery between December 30 and January 1 to meet winter demand.
 
 Europe's search for alternative suppliers could intensify competition for available LNG cargoes, while the redirection of Russian supplies towards Asian markets could partially offset regional supply pressures.
 
