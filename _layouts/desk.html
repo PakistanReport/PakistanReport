@@ -34,10 +34,10 @@ layout: default
   <h1>{{ page.title | escape }}</h1>
   <p>{{ desk.summary | escape }}</p>
   <p>{{ desk.details | escape }}</p>
-  <p>{% if page.desk_key == "economy" or page.desk_key == "business" or page.desk_key == "technology" %}This is an editorial desk.{% else %}This is an institutional byline.{% endif %} Pakistan Report takes responsibility for the accuracy of every article published under it. Read our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/corrections-policy/">Corrections Policy</a>.</p>
+  <p>Pakistan Report takes responsibility for the accuracy of every article published under it. Read our <a href="/editorial-policy/">Editorial Policy</a> and <a href="/corrections-policy/">Corrections Policy</a>.</p>
   <p><a href="/contact/">Contact the editorial desk</a> or <a href="/about/#our-editorial-desks">browse all desks</a>.</p>
   <h2>Editorial Leadership</h2>
-  <p><a href="{{ site.data.pr_kamran.url | relative_url }}">{{ site.data.pr_kamran.name | escape }}</a> — {{ site.data.pr_kamran.editorial_role | escape }}.{% if page.desk_key == "economy" or page.desk_key == "business" or page.desk_key == "technology" %} He also contributes to the Economics, Business &amp; Technology Desk.{% endif %}</p>
+  <p><a href="{{ site.data.pr_kamran.url | relative_url }}">{{ site.data.pr_kamran.name | escape }}</a> — {{ site.data.pr_kamran.editorial_role | escape }}. This desk reports to him.{% if page.desk_key == "economy" or page.desk_key == "business" or page.desk_key == "technology" %} He is also its lead contributor.{% endif %}</p>
   <h2 id="desk-archive" tabindex="-1">Latest articles</h2>
   {% assign article_count = 0 %}
   <ul class="desk-list">

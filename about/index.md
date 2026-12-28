@@ -20,7 +20,7 @@ Our [Editorial Policy](/editorial-policy/) explains these standards in more deta
 
 ## Editorial Leadership
 
-[Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — **Editor-in-Chief**. He is a Karachi-based financial markets professional with 15 years of industry experience, specialising in economic and business research, capital market analysis and investment trends. He also contributes to Economy, Business and Technology coverage.
+[Syed Muhammad Kamran](/author/syed-muhammad-kamran/) — **Editor-in-Chief**. He is a Karachi-based financial markets professional with 15 years of industry experience, specialising in economic and business research, capital market analysis and investment trends. He oversees all editorial desks, which report to him, and is the lead contributor to the Business, Economy and Technology desks.
 
 ## Our Editorial Desks
 

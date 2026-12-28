@@ -14,9 +14,7 @@ We believe in responsible presentation of news, with accurate headlines, relevan
 
 ## Authorship and Verification
 
-[Syed Muhammad Kamran](/author/syed-muhammad-kamran/) is Pakistan Report's Editor-in-Chief. Editorial leadership and article authorship are distinct: an institutional desk byline identifies the desk responsible for the article, and a named byline identifies the contributing author.
-
-Our [editorial desks](/about/#our-editorial-desks) identify the subject areas we cover. A desk byline is an institutional credit. Follow the byline to see the desk’s reporting scope, sources and recent articles.
+[Syed Muhammad Kamran](/author/syed-muhammad-kamran/) is Pakistan Report's Editor-in-Chief, overseeing the publication's editorial direction and standards. All [editorial desks](/about/#our-editorial-desks) report to him. He is also the lead contributor to the Business, Economy and Technology desks.
 
 We check key facts against available evidence, including official records, public data, regulatory announcements, company disclosures and credible reporting. We attribute claims to their sources and flag details we cannot independently confirm. Pakistan Report takes responsibility for the accuracy of every article published under its name.
 
