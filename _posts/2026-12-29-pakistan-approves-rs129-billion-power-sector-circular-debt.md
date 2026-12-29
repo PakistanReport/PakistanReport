@@ -37,7 +37,7 @@ Circular debt stood at Rs700 billion in 2017, Rs1,150 billion in 2018 and Rs1,60
 
 The reported figures for 2024, 2025 and 2026 were Rs2,393 billion, Rs1,614 billion and Rs1,675 billion, respectively.
 
-*Sources: Power Division and reported IMF figures. Provisional historical data including rounded estimates.*
+Sources: Power Division and reported IMF figures. Provisional historical data including rounded estimates.
 
 The newly approved Rs129 billion allocation is equivalent to approximately 7.7 per cent of the outstanding debt reported at the end of June 2026.
 
