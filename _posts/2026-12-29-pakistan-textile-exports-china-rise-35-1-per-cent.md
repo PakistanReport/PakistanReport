@@ -29,6 +29,10 @@ China's export growth of 35.1 per cent substantially exceeded the increases reco
 
 Exports to the European Union increased by 3.8 per cent to $3.21 billion, while shipments to the United States rose by 11.6 per cent to $2.33 billion.
 
+<!-- pr-inline:textile-export-growth:start -->
+<figure class="article-inline-figure" style="margin:1.5rem 0"><img src="/assets/images/2026-12-29-pakistan-textile-exports-china-rise-35-1-per-cent-inline-textile-export-growth-ddeba303d497c0d5.webp" alt="Bar chart comparing Pakistan’s textile export growth to China, the United States and the European Union with overall textile export growth." width="1600" height="900" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"><figcaption>Pakistan Report Illustration</figcaption></figure>
+<!-- pr-inline:textile-export-growth:end -->
+
 China's growing importance as a buyer of traditional textiles presents opportunities for Pakistani manufacturers to expand their presence in the Chinese market.
 
 ## Export Market Diversification Remains Important
