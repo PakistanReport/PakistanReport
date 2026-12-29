@@ -33,24 +33,11 @@ However, circular debt increased during FY2026, highlighting the need for contin
 
 *Outstanding debt in Rs billion (2017–2026)*
 
-| Year | Circular debt (Rs billion) |
-|---|---:|
-| 2017 | 700 |
-| 2018 | 1,150 |
-| 2019 | 1,600 |
-| 2020 | 2,150 |
-| 2021 | 2,250 |
-| 2022 | 2,350 |
-| 2023 | 2,300 |
-| 2024 | 2,393 |
-| 2025 | 1,614 |
-| 2026 | 1,675 |
+Circular debt stood at Rs700 billion in 2017, Rs1,150 billion in 2018 and Rs1,600 billion in 2019. It rose to Rs2,150 billion in 2020, Rs2,250 billion in 2021 and Rs2,350 billion in 2022, before reaching Rs2,300 billion in 2023.
 
-**Rs718 billion** — Debt reduction since 2024. **30%** — Overall decline since 2024.
+The reported figures for 2024, 2025 and 2026 were Rs2,393 billion, Rs1,614 billion and Rs1,675 billion, respectively.
 
 *Sources: Power Division and reported IMF figures. Provisional historical data including rounded estimates.*
-
-*Pakistan Report Illustration*
 
 The newly approved Rs129 billion allocation is equivalent to approximately 7.7 per cent of the outstanding debt reported at the end of June 2026.
 
