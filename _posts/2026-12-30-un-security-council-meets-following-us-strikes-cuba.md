@@ -1,7 +1,7 @@
 ---
 layout: "article"
 title: "UN Security Council Meets Following US Military Strikes on Cuba"
-description: "The UN Security Council held an emergency meeting following US military strikes on Cuba, with Pakistan urging restraint and diplomatic engagement."
+description: "The UN Security Council held emergency talks following US military strikes on Cuba, as Havana severed diplomatic ties with Washington."
 category: "World"
 author: "Pakistan Report Editorial Desk"
 date: "2026-12-30 00:25:12 +0500"
