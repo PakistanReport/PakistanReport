@@ -31,8 +31,6 @@ However, circular debt increased during FY2026, highlighting the need for contin
 
 ### Pakistan's Power Sector Circular Debt
 
-*Outstanding debt in Rs billion (2017–2026)*
-
 Circular debt stood at Rs700 billion in 2017, Rs1,150 billion in 2018 and Rs1,600 billion in 2019. It rose to Rs2,150 billion in 2020, Rs2,250 billion in 2021 and Rs2,350 billion in 2022, before reaching Rs2,300 billion in 2023.
 
 The reported figures for 2024, 2025 and 2026 were Rs2,393 billion, Rs1,614 billion and Rs1,675 billion, respectively.
