@@ -21,6 +21,7 @@
   {% if page.indexing_pilot_preview %}<meta name="robots" content="noindex, follow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">{% endif %}
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
   {% include publisher-branding.html %}
+  {% if page.layout == "desk" %}<meta name="googlebot-news" content="noindex">{% endif %}
 
   <meta property="og:site_name" content="Pakistan Report">
   <meta property="og:title"
