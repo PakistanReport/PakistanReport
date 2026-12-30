@@ -1,0 +1,33 @@
+  <!-- Publisher identity: browser/Google metadata only; no visible page elements. -->
+  <link rel="icon" type="image/png" sizes="512x512" href="{{ site.url }}/assets/branding/pakistan-report-icon.png">
+  {% if page.url == '/' or page.url == '/index.html' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "{{ site.url }}/#website",
+        "url": "{{ site.url }}/",
+        "name": "Pakistan Report",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "{{ site.url }}/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "{{ site.url }}/#organization",
+        "name": "Pakistan Report",
+        "url": "{{ site.url }}/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "{{ site.url }}/assets/branding/pakistan-report-icon.png",
+          "width": 512,
+          "height": 512
+        }
+      }
+    ]
+  }
+  </script>
+  {% endif %}
