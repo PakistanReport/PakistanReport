@@ -17,11 +17,14 @@ The index remained positive throughout the session, reaching an intraday high of
 
 ## Trading Volume Rises 31.6%
 
-| Market indicator | December 30 | December 31 | Change |
-| --- | ---: | ---: | ---: |
-| KSE-100 Index | 167,061 | 168,255 | +0.71% |
-| Volume (million shares) | 444.96 | 585.57 | +31.60% |
-| Traded value (Rs billion) | 11.08 | 12.15 | +9.68% |
+<table style="width:100%;max-width:100%;border-collapse:collapse;margin:0 0 0.75rem;font-size:clamp(13px,3.4vw,16px);line-height:1.45">
+<thead><tr><th scope="col" style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Market indicator</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">December 30</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">December 31</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Change</th></tr></thead>
+<tbody>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">KSE-100 Index</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">167,061</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">168,255</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+0.71%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">Volume (million shares)</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">444.96</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">585.57</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+31.60%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">Traded value (Rs billion)</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">11.08</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">12.15</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+9.68%</td></tr>
+</tbody>
+</table>
 
 *Source: [Pakistan Stock Exchange](https://dps.psx.com.pk/); Pakistan Report calculations.*
 
@@ -39,16 +42,19 @@ Earlier this month, the company completed a [five-for-one stock split](https://d
 
 The KSE-100 lost 5,799.58 points during 2026. The benchmark gained 3.59% during January–June before declining 6.68% during July–December.
 
-| Index | 2026 annual return |
-| --- | ---: |
-| KSE-100 | −3.33% |
-| KSE-100 Price Return | −9.07% |
-| KSE-30 | −8.49% |
-| KSE All Share | −3.68% |
-| KMI-30 | −0.82% |
-| Banking Tradable Index | −10.78% |
-| Oil and Gas Tradable Index | −8.36% |
-| PSX Dividend 20 | +2.44% |
+<table style="width:100%;max-width:100%;border-collapse:collapse;margin:0 0 0.75rem;font-size:clamp(13px,3.4vw,16px);line-height:1.45">
+<thead><tr><th scope="col" style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Index</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">2026 annual return</th></tr></thead>
+<tbody>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">KSE-100</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−3.33%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">KSE-100 Price Return</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−9.07%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">KSE-30</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−8.49%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">KSE All Share</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−3.68%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">KMI-30</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−0.82%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">Banking Tradable Index</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−10.78%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">Oil and Gas Tradable Index</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−8.36%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">PSX Dividend 20</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+2.44%</td></tr>
+</tbody>
+</table>
 
 *Source: [PSX Data Portal](https://dps.psx.com.pk/).*
 
@@ -56,11 +62,14 @@ Cash dividends helped cushion investor losses, as reflected in the difference be
 
 ## Top Three Performing KSE-100 Stocks in 2026
 
-| Company | Estimated full-year return |
-| --- | ---: |
-| S.S. Oil Mills | +72% |
-| Ghandhara Industries | +42% |
-| Cnergyico PK | +41% |
+<table style="width:100%;max-width:100%;border-collapse:collapse;margin:0 0 0.75rem;font-size:clamp(13px,3.4vw,16px);line-height:1.45">
+<thead><tr><th scope="col" style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Company</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Estimated full-year return</th></tr></thead>
+<tbody>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">S.S. Oil Mills</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+72%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">Ghandhara Industries</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+42%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">Cnergyico PK</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+41%</td></tr>
+</tbody>
+</table>
 
 *Source: [Topline Securities research](https://www.linkedin.com/feed/update/urn:li:ugcPost:7544047136577843200/) through December 30, adjusted for December 31 price movements by Pakistan Report. Returns are approximate.*
 
@@ -72,17 +81,20 @@ Cnergyico recorded a significant earnings recovery amid stronger refinery margin
 
 ## KSE-100 Historical Performance
 
-| Calendar year | Closing index | Annual return |
-| --- | ---: | ---: |
-| 2023 | 62,451.04 | +54.50% |
-| 2024 | 115,126.90 | +84.35% |
-| 2025 | 174,054.32 | +51.18% |
-| 2026 | 168,254.74 | −3.33% |
+<table style="width:100%;max-width:100%;border-collapse:collapse;margin:0 0 0.75rem;font-size:clamp(13px,3.4vw,16px);line-height:1.45">
+<thead><tr><th scope="col" style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Calendar year</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Closing index</th><th scope="col" style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;font-weight:700;background:#f0f4f1;">Annual return</th></tr></thead>
+<tbody>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">2023</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">62,451.04</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+54.50%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">2024</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">115,126.90</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+84.35%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">2025</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">174,054.32</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">+51.18%</td></tr>
+<tr><td style="padding:0.55em 0.55em;text-align:left;vertical-align:top;border-bottom:1px solid #dce2df;">2026</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">168,254.74</td><td style="padding:0.55em 0.55em;text-align:right;vertical-align:top;border-bottom:1px solid #dce2df;white-space:nowrap;font-variant-numeric:tabular-nums;">−3.33%</td></tr>
+</tbody>
+</table>
 
 *Source: [SBP historical statistics](https://www.sbp.org.pk/assets/documents/bulletin/MSB_October_2026.pdf), PSX and Pakistan Report calculations.*
 
 <!-- pr-inline:annual-returns:start -->
-<figure class="article-inline-figure" style="margin:1.5rem 0"><img src="/assets/images/2026-12-31-kse-100-final-trading-session-2026-annual-performance-inline-annual-returns-72247518c1ee25c9.webp" alt="KSE-100 annual returns: 54.50% in 2023, 84.35% in 2024, 51.18% in 2025 and negative 3.33% in 2026." width="1600" height="900" loading="lazy" decoding="async" style="display:block;max-width:100%;height:auto"><figcaption>KSE-100 annual returns, 2023–2026<br>Source: SBP, PSX and Pakistan Report calculations</figcaption></figure>
+<figure class="article-inline-figure" style="width:100%;max-width:100%;margin:1.5rem 0;text-align:left"><img src="/assets/images/2026-12-31-kse-100-final-trading-session-2026-annual-performance-inline-annual-returns-72247518c1ee25c9.webp" alt="KSE-100 annual returns: 54.50% in 2023, 84.35% in 2024, 51.18% in 2025 and negative 3.33% in 2026." width="1600" height="900" loading="lazy" decoding="async" style="display:block;width:100%;max-width:100%;height:auto"><figcaption style="margin:0.45rem 0 0;font-size:0.82em;line-height:1.45;color:#65716c;text-align:left">KSE-100 annual returns, 2023–2026<br>Source: SBP, PSX and Pakistan Report calculations</figcaption></figure>
 <!-- pr-inline:annual-returns:end -->
 
 ## Why the Stock Market Declined in 2026
