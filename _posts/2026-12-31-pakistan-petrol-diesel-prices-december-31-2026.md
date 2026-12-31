@@ -55,11 +55,9 @@ The notified prices exclude secondary freight charges associated with transporti
 
 Customs duty, the direct petroleum levy and the climate support levy collectively account for Rs92.11 per litre of petrol, representing approximately 30.1% of its notified price.
 
-For diesel, these government charges amount to Rs100.68 per litre, or 32.4% of its price.
+For diesel, these government charges amount to Rs100.68 per litre, or 32.4% of its price. Neither petrol nor diesel currently carries sales tax.
 
 Although the notified petroleum levy on petrol is Rs80 per litre, Rs10.95 is accounted for through refinery contributions, leaving Rs69.05 as the direct levy added during price calculation.
-
-Both fuels currently carry zero sales tax.
 
 ## How Pakistan Determines Daily Fuel Prices
 
