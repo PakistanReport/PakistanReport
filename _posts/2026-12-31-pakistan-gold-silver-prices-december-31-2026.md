@@ -13,7 +13,7 @@ image_caption: "Pakistan Report Illustration"
 
 **KARACHI, December 31, 2026:** Gold prices in Pakistan have fallen 17.2% since the end of 2025, as higher global interest rates and a stronger US dollar have placed pressure on precious metals.
 
-According to the latest [rates announced by the All Pakistan Gems and Jewellers Sarafa Association (APGJSA)](https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs5900-per-tola-65964) on December 30, gold declined by Rs5,900 per tola, while silver fell by Rs151 per tola.
+According to the latest reported rates announced by the All Pakistan Gems and Jewellers Sarafa Association (APGJSA) on December 30, gold declined by Rs5,900 per tola, while silver fell by Rs151 per tola.
 
 ## Latest Gold and Silver Prices in Pakistan
 
@@ -27,7 +27,7 @@ According to the latest [rates announced by the All Pakistan Gems and Jewellers 
 
 Source: APGJSA, December 30, 2026.
 
-Separately, the live Karachi Sarafa board quoted 24-karat gold at Rs389,500 per tola, with a selling price of Rs390,500 at 10:55am on Thursday, according to [Investify](https://www.investify.pk/gold-rate-in-pakistan).
+Separately, the live Karachi Sarafa board quoted 24-karat gold at Rs389,500 per tola, with a selling price of Rs390,500 at 10:55am on Thursday, according to Investify.
 
 These are separate market quotations rather than newly announced APGJSA benchmark rates.
 
@@ -40,13 +40,13 @@ Silver has experienced considerably greater losses than gold in Pakistan during 
 | Gold | Rs456,962 | Rs378,536 | −17.2% |
 | Silver | Rs7,718 | Rs4,604 | −40.3% |
 
-Sources: APGJSA rates for [December 31, 2025](https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs2500-per-tola-57564) and [December 30, 2026](https://mettisglobal.news/Gold-price-in-Pakistan-falls-Rs5900-per-tola-65964).
+Sources: Reported APGJSA benchmark rates for December 31, 2025 and December 30, 2026.
 
 Gold has lost Rs78,426 per tola over this period, while silver has declined by Rs3,114 per tola.
 
 ## International Gold Heads Towards Worst Year Since 2013
 
-International spot gold recovered 1.3% to $3,571.14 per troy ounce at 12:04pm Pakistan time on Thursday, according to [Reuters market data](https://www.reuters.com/world/india/gold-heads-biggest-annual-drop-since-2013-hawkish-fed-outlook-2026-12-31/).
+International spot gold recovered 1.3% to $3,571.14 per troy ounce at 12:04pm Pakistan time on Thursday, according to Reuters market data.
 
 Despite the recovery, gold remained approximately 36% below its January record high of $5,594.82.
 
