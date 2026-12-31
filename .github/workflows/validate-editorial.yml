@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - '_posts/**'
+      - '_plugins/pr_historical_author_credit.rb'
       - 'assets/images/**'
       - '.github/workflows/validate-editorial.yml'
   push:
@@ -28,3 +29,31 @@ jobs:
           test -s assets/images/pakistan-international-bonds.webp
           grep -q '^published: true$' _posts/2026-10-14-pakistan-plans-new-international-bonds.md
           test -f _site/economy/pakistan-plans-new-international-bonds-as-finance-minister-outlines-funding-strategy/index.html || find _site -iname '*international-bonds*' -print
+      - name: Verify author credit on all Economy, Business and Technology articles
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          root = Path('_site')
+          name = 'Syed Muhammad Kamran'
+          profile = 'https://pakistanreport.pk/author/syed-muhammad-kamran/'
+          for category in ('economy', 'business', 'technology'):
+              count = 0
+              for path in (root / category).rglob('index.html'):
+                  html = path.read_text(encoding='utf-8')
+                  docs = re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S)
+                  for doc in docs:
+                      data = json.loads(doc)
+                      if not isinstance(data, dict) or data.get('@type') != 'NewsArticle':
+                          continue
+                      count += 1
+                      author = data.get('author', {})
+                      assert author.get('@type') == 'Person', (path, author)
+                      assert author.get('name') == name, (path, author)
+                      assert author.get('url') == profile, (path, author)
+                      byline = re.search(r'<div class="byline">(.*?)</div>', html, re.S)
+                      assert byline and name in byline.group(1), (path, 'missing visible named byline')
+                      assert '/author/syed-muhammad-kamran/' in byline.group(1), (path, 'missing author profile link')
+              assert count > 0, (category, 'No articles checked')
+              print(category, count, 'articles verified')
+          PY
