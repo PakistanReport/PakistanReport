@@ -5,7 +5,7 @@ description: "Pakistan prepares to welcome 2027 with fireworks, musical concerts
 category: "Pakistan"
 author: "Pakistan Report Editorial Desk"
 date: "2026-12-31 21:30:10 +0500"
-published: true
+published: false
 image: "/assets/images/2026-12-31-pakistan-new-year-2027-celebrations-fireworks.webp"
 image_alt: "New Year fireworks illuminating the night sky near Minar-e-Pakistan in Lahore."
 image_caption: "Pakistan Report Illustration"
