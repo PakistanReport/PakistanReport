@@ -262,6 +262,53 @@
       line-height: 1.78;
     }
 
+    /* Responsive data tables: keep narrow articles within the reading column. */
+    .article-body {
+      min-width: 0;
+    }
+
+    .article-table-scroll {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      margin: 0 0 1rem;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: clamp(13px, 3.4vw, 16px);
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .article-body table th,
+    .article-body table td {
+      padding: 0.55em;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: middle;
+    }
+
+    .article-body table th {
+      background: #f0f4f1;
+      font-weight: 700;
+    }
+
+    /* Kramdown emits inline right alignment for numeric columns. */
+    .article-body table td[style*="text-align:right"],
+    .article-body table td[style*="text-align: right"] {
+      white-space: nowrap;
+    }
+
+    @media (max-width: 400px) {
+      .article-body table th,
+      .article-body table td {
+        padding: 0.5em 0.38em;
+      }
+    }
+
     .article-body p {
       margin: 0 0 25px;
     }
@@ -682,7 +729,7 @@
 
   <article class="article-body">
 
-    {{ content }}
+    {{ content | replace: '<table', '<div class="article-table-scroll"><table' | replace: '</table>', '</table></div>' }}
 
     <div class="article-ad">
       Advertisement
