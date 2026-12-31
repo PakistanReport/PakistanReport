@@ -34,6 +34,8 @@ According to OGRA's pricing calculations, the cost of petrol upon arrival at Kar
 
 Customs duties, government levies, transportation costs and distribution margins account for the remaining price components.
 
+Pakistan applies an import-based pricing benchmark to domestically refined petroleum products as well. Therefore, locally produced petrol and diesel are subject to the same notified consumer prices, despite differences in actual production costs.
+
 | Price component | Petrol (Rs) | Diesel (Rs) |
 |---|---:|---:|
 | Fuel cost at Karachi Port | 187.71 | 178.49 |
