@@ -3,7 +3,7 @@ layout: "article"
 title: "KSE-100 Gains 558 Points as Pakistan Stock Exchange Opens 2027 Higher"
 description: "Pakistan’s benchmark KSE-100 Index gained 558 points in the first trading session of 2027, although trading volume declined by more than 41 per cent."
 category: "Business"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 20:06:57 +0500"
 published: true
 image: "/assets/images/2027-01-01-kse-100-gains-558-points-pakistan-stock-exchange-opens-2027-higher.webp"
