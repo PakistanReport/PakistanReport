@@ -3,7 +3,7 @@ layout: "article"
 title: "Gold Prices in Pakistan Rise to Rs380,136 Per Tola as 2027 Begins"
 description: "Gold prices in Pakistan increased by Rs1,600 per tola on the first day of 2027, while silver rose to Rs4,702 per tola."
 category: "Economy"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 20:52:08 +0500"
 published: true
 image: "/assets/images/2027-01-01-pakistan-gold-silver-prices-january-1-2027.webp"
