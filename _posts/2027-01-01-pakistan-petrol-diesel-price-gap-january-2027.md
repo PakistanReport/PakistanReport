@@ -3,7 +3,7 @@ layout: "article"
 title: "Pakistan’s Petrol and Diesel Price Gap Narrows to Just Rs1 as 2027 Begins"
 description: "Diesel prices have fallen by Rs32 per litre since December 1, narrowing the price difference with petrol from Rs31 to just Rs1."
 category: "Economy"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 12:10:07 +0500"
 published: true
 image: "/assets/images/2027-01-01-pakistan-petrol-diesel-price-gap-january-2027.webp"
