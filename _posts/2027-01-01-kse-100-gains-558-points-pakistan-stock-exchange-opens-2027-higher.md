@@ -6,8 +6,8 @@ category: "Business"
 author: "Syed Muhammad Kamran"
 date: "2027-01-01 20:06:57 +0500"
 published: true
-image: "/assets/images/2027-01-01-kse-100-gains-558-points-pakistan-stock-exchange-opens-2027-higher.webp"
-image_alt: "Investors monitoring a KSE-100 display showing the benchmark index closing at 168,812.92 points."
+image: "/assets/images/2027-01-01-kse-100-gains-558-points-pakistan-stock-exchange-opens-2027-higher-a6fdce796c6ff237.webp"
+image_alt: "Stock traders monitoring market data on computer screens at a brokerage office in Karachi."
 image_caption: "Pakistan Report Illustration"
 ---
 
