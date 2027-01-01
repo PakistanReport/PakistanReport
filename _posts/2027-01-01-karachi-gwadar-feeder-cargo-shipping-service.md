@@ -3,7 +3,7 @@ layout: "article"
 title: "Pakistan Explores Karachi–Gwadar Cargo Shipping Service to Expand Regional Trade"
 description: "Pakistan is assessing a coastal cargo shipping service between Karachi and Gwadar to reduce transportation costs, facilitate exports and expand regional trade."
 category: "Business"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 13:21:42 +0500"
 published: true
 image: "/assets/images/2027-01-01-karachi-gwadar-feeder-cargo-shipping-service.webp"
