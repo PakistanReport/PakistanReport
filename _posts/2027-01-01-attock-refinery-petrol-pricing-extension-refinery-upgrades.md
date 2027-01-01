@@ -3,7 +3,7 @@ layout: "article"
 title: "Attock Refinery CEO Warns Petrol Pricing Extension Threatens $5 Billion Refinery Upgrades"
 description: "Attock Refinery warns that extending the petrol pricing mechanism until January 7 threatens financing for $5 billion in refinery upgrades as domestic producers face mounting levy costs."
 category: "Business"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 21:41:09 +0500"
 published: true
 image: "/assets/images/2027-01-01-attock-refinery-petrol-pricing-extension-refinery-upgrades.webp"
