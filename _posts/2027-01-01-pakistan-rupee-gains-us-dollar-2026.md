@@ -3,7 +3,7 @@ layout: "article"
 title: "Pakistan’s Rupee Gains 1.5% Against US Dollar in 2026, Closing at Rs276.05"
 description: "Pakistan’s rupee strengthened against the dollar, euro and British pound in 2026 as total liquid foreign exchange reserves reached $27.77 billion."
 category: "Economy"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 13:02:44 +0500"
 published: true
 image: "/assets/images/2027-01-01-pakistan-rupee-gains-us-dollar-2026.webp"
