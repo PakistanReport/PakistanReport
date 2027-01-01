@@ -3,7 +3,7 @@ layout: "article"
 title: "Pakistan’s Inflation Hits 10% in December Despite Monthly Price Decline"
 description: "Pakistan’s annual inflation climbed to 10 per cent in December 2026, with food and housing-related expenses accounting for nearly two-thirds of the increase."
 category: "Economy"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-01 20:40:37 +0500"
 published: true
 image: "/assets/images/2027-01-01-pakistan-inflation-10-percent-december-2026.webp"
