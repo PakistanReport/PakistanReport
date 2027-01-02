@@ -72,12 +72,17 @@ Consequently, power-sector costs must be recovered over fewer electricity units,
 
 Capacity payments and energy charges together account for approximately 84.4 per cent of the net revenue requirement.
 
-## What Consumers Will Actually Pay
+## How Electricity Tariffs Are Determined
 
-The Rs33.49 tariff represents the regulator-determined average rather than a uniform rate applicable to every consumer.
+Electricity tariffs in Pakistan are determined through a four-step process:
 
-Government subsidies, cross-subsidies and category-wise tariff notifications will determine applicable consumer rates, as illustrated by the [official 2026 tariff notification](https://nepra.org.pk/tariff/Tariff/Notifications/2026/02%20Feb/S.R.O.%20279%281%292026%20dated%2012-02-2026.pdf).
+1. **Cost submissions:** Power-sector entities submit their power purchase, transmission, distribution and other financial requirements to NEPRA.
+2. **NEPRA determination:** The regulator examines these costs and determines the revenue requirement and corresponding electricity tariffs.
+3. **Government notification:** The federal government incorporates subsidies and cross-subsidies into its consumer tariff proposal, which undergoes the applicable regulatory process before notification.
+4. **Consumer billing:** Distribution companies charge residential, commercial, industrial and other consumers according to their applicable notified tariffs, along with adjustments, surcharges and taxes.
 
-Actual electricity bills may also include fuel cost adjustments, quarterly adjustments, surcharges, fixed charges and applicable taxes.
+Therefore, the NEPRA-determined average tariff of Rs33.49 per unit does not automatically translate into higher electricity bills. Actual consumer rates will depend on the government's subsequent tariff notification.
+
+The [official 2026 electricity tariff notification](https://nepra.org.pk/tariff/Tariff/Notifications/2026/02%20Feb/S.R.O.%20279%281%292026%20dated%2012-02-2026.pdf) illustrates this distinction.
 
 Reducing electricity costs will therefore require not only cheaper power generation but also better utilisation of existing generation capacity and improved distribution efficiency.
