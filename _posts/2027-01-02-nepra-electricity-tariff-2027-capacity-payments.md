@@ -3,7 +3,7 @@ layout: "article"
 title: "NEPRA Sets Rs33.49 Electricity Tariff for 2027, With Nearly Half Going to Capacity Payments"
 description: "NEPRA’s determined electricity tariff rises to Rs33.49 per unit for 2027, with capacity payments accounting for nearly half the cost despite lower overall revenue requirements."
 category: "Economy"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-02 13:56:51 +0500"
 published: true
 image: "/assets/images/2027-01-02-nepra-electricity-tariff-2027-capacity-payments.webp"
