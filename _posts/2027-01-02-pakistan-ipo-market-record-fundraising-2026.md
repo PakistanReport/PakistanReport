@@ -3,7 +3,7 @@ layout: "article"
 title: "Pakistan’s IPO Market Raises Record Rs27.2 Billion in 2026"
 description: "Pakistan’s IPO market raised a record Rs27.2 billion in 2026, with 14 new listings despite declining stock market performance and mixed returns for investors."
 category: "Business"
-author: "Pakistan Report Editorial Desk"
+author: "Syed Muhammad Kamran"
 date: "2027-01-02 13:32:35 +0500"
 published: true
 image: "/assets/images/2027-01-02-pakistan-ipo-market-record-fundraising-2026.webp"
